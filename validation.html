@@ -1,0 +1,29 @@
+<!-- Danny Campbell -->
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Portal</title>
+    <link rel="stylesheet" href="validation.css">
+    <script src="validation.js"></script>
+</head>
+<body>
+        <!-- container for input fields -->
+    <div class="container">
+        <h1>Member Login</h1>
+        <form id="stringForm" onsubmit="return validateForm()">
+            <!-- text box for First Name -->
+            <input type="text" id="firstName" placeholder="First Name" required>
+            <!-- text box for Last Name -->
+            <input type="text" id="lastName" placeholder="Last Name" required>
+            <!-- text box for Zip Code -->
+            <input type="text" id="zipCode" placeholder="Zip Code (5 digits)" required>
+            <!-- submit button-->
+            <button type="submit">Validation</button>
+        </form>
+
+        <!-- message field -->
+        <div id="statusMessage"></div>
+    </div>
+</body>
+</html>
